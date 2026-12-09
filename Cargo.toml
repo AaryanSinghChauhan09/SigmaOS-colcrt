@@ -1,24 +1,29 @@
 [package]
-name = "colcrt"
+name = "sigmaos-colcrt"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: colcrt"
-repository = "https://github.com/AaryanSinghChauhan09/colcrt"
+description = "SigmaOS colcrt — CRT preview filter (util-linux colcrt-inspired)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "colcrt_lib"
+name = "sigmaos_colcrt"
 path = "src/lib.rs"
 crate-type = ["rlib"]
+
+[[bin]]
+name = "colcrt"
+path = "src/main.rs"
 
 [dependencies]
 thiserror = "1.0"
 log = "0.4"
+unicode-width = "0.2"
 
 [dev-dependencies]
 pretty_assertions = "1.4"

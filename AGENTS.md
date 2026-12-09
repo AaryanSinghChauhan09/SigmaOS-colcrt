@@ -1,0 +1,22 @@
+# AGENTS.md — SigmaOS-colcrt
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs util-linux
+  `colcrt(1)` where applicable (132-col buffer, `_`→`-` underline row,
+  ESC 7/8 rubout, pipe-vs-file >132-col divergence).
