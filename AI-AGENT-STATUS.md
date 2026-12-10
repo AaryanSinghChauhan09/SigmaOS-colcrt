@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-colcrt
 - **Description:** util-linux colcrt text filter
-- **Implementation:** Rust crate — 2 source file(s), ~484 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Implementation:** Rust crate — 2 source file(s), ~469 LOC
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold colcrt component (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** Implement colcrt: util-linux-compatible CRT preview filter (2026-12-09)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** colcrt
 - **Depends on:** —
 
