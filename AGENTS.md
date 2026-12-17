@@ -20,3 +20,7 @@ cargo fmt --check
 - Fidelity target: byte-identical observable behaviour vs util-linux
   `colcrt(1)` where applicable (132-col buffer, `_`→`-` underline row,
   ESC 7/8 rubout, pipe-vs-file >132-col divergence).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-colcrt-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
