@@ -1,6 +1,6 @@
 ---
 name: sigmaos-colcrt-maintenance
-description: Maintain SigmaOS-colcrt (system): util-linux colcrt text filter
+description: "Maintain SigmaOS-colcrt (system): util-linux colcrt text filter"
 ---
 
 # SigmaOS-colcrt Maintenance & Parity Skill
