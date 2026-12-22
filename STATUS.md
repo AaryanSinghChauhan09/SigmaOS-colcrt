@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  colcrt
+- Provides:  `colcrt`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
