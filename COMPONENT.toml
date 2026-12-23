@@ -8,7 +8,7 @@ description = "util-linux colcrt text filter"
 upstream = []
 
 [contract]
-provides = ["colcrt"]
+provides = ["colcrt", "sigmaos-colcrt"]
 depends_on = []
 
 [maturity]
