@@ -1,5 +1,5 @@
 [component]
-name = "colcrt"
+name = "SigmaOS-colcrt"
 tier = 2
 stability = "stable"
 language = "rust"
